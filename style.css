@@ -1,0 +1,78 @@
+
+.navbar{
+    position:sticky !important ;
+    top: 0px !important;
+    padding: 0px !important;
+    margin: 0px !important;
+}
+    
+
+
+.Fintech{
+    color: blue;
+}
+.Login{
+    padding: 10px;
+    border-radius:40px;
+    background-color: transparent;
+    color: black;
+    width: 80px;
+
+
+}
+.Sign{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width: 80px;
+    border-radius: 40px;
+}
+.btn1{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width:140px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.btn2{
+    padding: 10px;
+    width: 150px;
+    border-radius: 40px;
+    margin: 5px;
+}
+.col{
+    margin-top: 60px;
+}
+.How{
+    text-align: center;
+    margin-top: 50px;
+}
+.Read{
+    background-color: blueviolet;
+    color: white;
+    padding: 10px;
+    width:140px;
+    margin: 10px;
+    justify-content: flex-start;
+    border-radius: 50px;
+}
+.start{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width:140px;
+    margin: 10px;
+    justify-content: flex-start;
+    border-radius: 50px;
+}
+.Emp{
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: darkblue;
+    width: 1500px;
+    height: 400px;
+    margin: 50px;
+    padding: 50px;
+}
